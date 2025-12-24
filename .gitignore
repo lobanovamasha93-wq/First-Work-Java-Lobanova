@@ -30,4 +30,6 @@ bin/
 .vscode/
 
 ### Mac OS ###
-.DS_Store
+.DS_Storeout/
+out/
+out/
